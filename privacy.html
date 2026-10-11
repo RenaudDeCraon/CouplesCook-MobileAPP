@@ -5,26 +5,27 @@
 h1{color:#b04a2f}h2{margin-top:34px;font-size:1.15rem}code{background:#f2ede4;padding:2px 5px;border-radius:4px}
 .lang{margin:28px 0;padding-top:24px;border-top:2px solid #eddcd2}</style></head><body>
 <h1>CouplesCook — Privacy Policy</h1>
-<p><em>Last updated: 5 October 2026</em></p>
+<p><em>Last updated: 11 October 2026</em></p>
 
-<p><strong>Short version: CouplesCook does not collect, track, or transmit your personal data. There is no account and no advertising. We use anonymous usage statistics to see which parts of the app are used.</strong></p>
+<p><strong>Short version: CouplesCook has no account system or advertising. Your profile stays on your device. Optional AI requests, purchases, content downloads and anonymous usage statistics involve the services described below.</strong></p>
 
 <h2>What stays on your device</h2>
-<p>Everything you enter — your name and your partner's name, dietary preferences, allergies, fridge ingredients, cooking history, badges, and any recipes you generate — is stored only on your iPhone, using the system's standard local storage. Your profile photo is saved in the app's own private folder. None of this is uploaded anywhere, and we cannot see it. Deleting the app deletes all of it.</p>
+<p>Your name and your partner's name, dietary preferences, allergies, fridge ingredients, cooking history, badges and saved recipes are stored locally using the system's standard storage. Text you submit for AI processing is the exception described below. Your profile photo is saved in the app's own private folder. Profile data is not uploaded by the app. Deleting the app removes its local data; device backups may retain a copy.</p>
 
 <h2>When the app contacts the internet</h2>
 <ul>
 <li><strong>Recipe photographs</strong> are loaded from Unsplash (unsplash.com). Like any image on the web, Unsplash's servers receive the request, including your IP address. No information about you or your cooking is sent.</li>
-<li><strong>AI recipe creation (Premium only)</strong> — if you choose to generate a recipe, the dish name and optional description you type are sent to our AI provider (Groq) to produce the recipe. Nothing else is sent: no name, no history, no device identifier. If you never use this feature, no such request is ever made.</li>
-<li><strong>Purchases</strong> are handled entirely by Apple — we never see your payment details. To keep track of whether you own the premium unlock, we use RevenueCat, a purchase-management service. RevenueCat receives a randomly generated anonymous identifier, your purchase history for this app, and basic device and country information. It does not receive your name, your recipes, or anything else you enter in the app.</li>
-<li><strong>Anonymous usage statistics</strong> are sent to TelemetryDeck (telemetrydeck.com), a privacy-focused analytics service: which screens are opened and for how long, whether a cooking session was finished, and whether the share or purchase buttons were used, together with the app version, iOS version and device model. The device identifier is hashed before it leaves your phone and cannot be traced back to you. Nothing you type in the app is included.</li>
+<li><strong>AI recipe creation and pasted recipes</strong> — when you request a generated recipe or split pasted recipe text, that text and the selected language pass through our Cloudflare proxy to Google Gemini (paid service), with Groq and OpenRouter as fallback providers. OpenRouter may route the request to its configured model provider. An anonymous installation identifier is sent to Cloudflare for daily usage limits; provider requests do not include your profile names or cooking history. Do not paste personal or sensitive information. AI requests are optional. Provider processing is governed by their applicable terms and privacy policies. Our application does not log prompt text on the proxy.</li>
+<li><strong>Menu and recipe updates</strong> are fetched from Cloudflare with your selected language. Cloudflare receives the network request and IP address. Daily AI quota storage contains a hashed installation identifier and the current UTC day/count.</li>
+<li><strong>Purchases</strong> are handled entirely by Apple — we never see your payment details. To keep track of your subscription, lifetime access or seasonal pack entitlement, we use RevenueCat, a purchase-management service. RevenueCat receives a randomly generated anonymous identifier, your purchase history for this app, and basic device and country information. It does not receive your name, your recipes, or anything else you enter in the app.</li>
+<li><strong>Anonymous usage statistics</strong> are sent to TelemetryDeck (telemetrydeck.com), a privacy-focused analytics service: which screens are opened and for how long, whether a cooking session was finished, and whether the share or purchase buttons were used, together with the app version, iOS version and device model. The device identifier is hashed before it leaves your phone and is not linked by us to your profile. Nothing you type in the app is included.</li>
 </ul>
 
 <h2>What we never do</h2>
-<p>No tracking or advertising identifiers. No advertising. No selling or sharing of your data. No user accounts, and nothing that identifies you personally.</p>
+<p>No tracking or advertising identifiers. No advertising. We do not sell your data. Service providers process only the information described above. There are no user accounts.</p>
 
 <h2>Children</h2>
-<p>CouplesCook is a general-audience cooking app and does not knowingly collect information from anyone, including children.</p>
+<p>CouplesCook is a general-audience cooking app and does not ask for an age or a child profile. Avoid including personal information in AI requests.</p>
 
 <h2>Notifications</h2>
 <p>The app may ask permission to send you a notification when you unlock a cooking badge. You can decline, and the app works fully without it.</p>
@@ -34,19 +35,20 @@ h1{color:#b04a2f}h2{margin-top:34px;font-size:1.15rem}code{background:#f2ede4;pa
 
 <div class="lang">
 <h1>CouplesCook — Gizlilik Politikası</h1>
-<p><em>Son güncelleme: 5 Ekim 2026</em></p>
-<p><strong>Kısaca: CouplesCook kişisel verilerinizi toplamaz, takip etmez ve hiçbir yere göndermez. Hesap sistemi ve reklam yoktur. Uygulamanın hangi bölümlerinin kullanıldığını görmek için anonim kullanım istatistikleri toplanır.</strong></p>
+<p><em>Son güncelleme: 11 Ekim 2026</em></p>
+<p><strong>Kısaca: CouplesCook’ta hesap sistemi ve reklam yoktur. Profiliniz cihazınızda kalır. İsteğe bağlı yapay zekâ istekleri, satın alımlar, içerik indirmeleri ve anonim kullanım istatistikleri aşağıdaki hizmetlerle işlenir.</strong></p>
 <h2>Cihazınızda kalanlar</h2>
-<p>Girdiğiniz her şey — adınız ve partnerinizin adı, diyet tercihleri, alerjiler, buzdolabı malzemeleri, pişirme geçmişi, rozetler ve oluşturduğunuz tarifler — yalnızca iPhone'unuzda saklanır. Profil fotoğrafınız uygulamanın kendi özel klasöründedir. Hiçbiri bir yere yüklenmez ve tarafımızca görülemez. Uygulamayı silmeniz bu verilerin tamamını siler.</p>
+<p>Adınız ve partnerinizin adı, diyet tercihleri, alerjiler, buzdolabı malzemeleri, pişirme geçmişi, rozetler ve kaydettiğiniz tarifler cihazınızda saklanır. Yapay zekâya gönderdiğiniz metinler aşağıda açıklanan istisnadır. Profil fotoğrafınız uygulamanın kendi özel klasöründedir. Profil verileri uygulama tarafından yüklenmez. Uygulamayı silmeniz yerel verilerini siler; cihaz yedekleri bir kopya tutabilir.</p>
 <h2>Uygulamanın internete bağlandığı anlar</h2>
 <ul>
 <li><strong>Tarif fotoğrafları</strong> Unsplash üzerinden yüklenir; her web görselinde olduğu gibi Unsplash sunucuları isteği ve IP adresinizi görür. Sizinle veya yemeğinizle ilgili bilgi gönderilmez.</li>
-<li><strong>Yapay zekâ ile tarif oluşturma (yalnızca Premium)</strong> — tarif oluşturmayı seçerseniz, yazdığınız yemek adı ve isteğe bağlı açıklama tarifi üretmek için yapay zekâ sağlayıcımıza (Groq) gönderilir. Başka hiçbir şey gönderilmez. Bu özelliği kullanmazsanız böyle bir istek hiç yapılmaz.</li>
-<li><strong>Satın alma işlemleri</strong> tamamen Apple tarafından yürütülür; ödeme bilgilerinizi görmeyiz. Premium erişiminizin takibi için satın alma yönetim hizmeti RevenueCat kullanılır. RevenueCat'e rastgele üretilmiş anonim bir kimlik, bu uygulamadaki satın alma geçmişiniz ve temel cihaz/ülke bilgisi iletilir. Adınız, tarifleriniz veya uygulamaya girdiğiniz başka hiçbir bilgi iletilmez.</li>
-<li><strong>Anonim kullanım istatistikleri</strong> gizlilik odaklı analitik hizmeti TelemetryDeck'e (telemetrydeck.com) gönderilir: hangi ekranların ne kadar süre açık kaldığı, pişirmenin tamamlanıp tamamlanmadığı, paylaş ve satın al butonlarının kullanılıp kullanılmadığı; ayrıca uygulama sürümü, iOS sürümü ve cihaz modeli. Cihaz kimliği telefondan çıkmadan önce şifrelenir (hash) ve size geri bağlanamaz. Uygulamaya yazdığınız hiçbir şey gönderilmez.</li>
+<li><strong>Yapay zekâ ve yapıştırılan tarifler</strong> — tarif oluşturduğunuzda veya yapıştırdığınız tarifi iki kişiye böldüğünüzde, metin ve seçili dil Cloudflare aracımız üzerinden önce ücretli Google Gemini hizmetine, gerekirse Groq ve OpenRouter'a gönderilir. OpenRouter isteği yapılandırılan model sağlayıcısına yönlendirebilir. Günlük kullanım sınırı için anonim kurulum kimliği Cloudflare'a gönderilir; profil isimleriniz ve pişirme geçmişiniz sağlayıcılara gönderilmez. Kişisel veya hassas bilgi yapıştırmayın. Bu özellik isteğe bağlıdır. Sağlayıcıların geçerli koşulları ve gizlilik politikaları uygulanır. Aracı uygulama kodumuz istek metinlerini günlüğe kaydetmez.</li>
+<li><strong>Menü ve tarif güncellemeleri</strong> seçili dilinizle Cloudflare üzerinden alınır. Cloudflare ağ isteğini ve IP adresini görür. Günlük yapay zekâ kotasında hash uygulanmış kurulum kimliği ve geçerli UTC günü/kullanım sayısı tutulur.</li>
+<li><strong>Satın alma işlemleri</strong> tamamen Apple tarafından yürütülür; ödeme bilgilerinizi görmeyiz. Abonelik, ömür boyu erişim ve sezon paketi yetkilerinin takibi için satın alma yönetim hizmeti RevenueCat kullanılır. RevenueCat'e rastgele üretilmiş anonim bir kimlik, bu uygulamadaki satın alma geçmişiniz ve temel cihaz/ülke bilgisi iletilir. Adınız, tarifleriniz veya uygulamaya girdiğiniz başka hiçbir bilgi iletilmez.</li>
+<li><strong>Anonim kullanım istatistikleri</strong> gizlilik odaklı analitik hizmeti TelemetryDeck'e (telemetrydeck.com) gönderilir: hangi ekranların ne kadar süre açık kaldığı, pişirmenin tamamlanıp tamamlanmadığı, paylaş ve satın al butonlarının kullanılıp kullanılmadığı; ayrıca uygulama sürümü, iOS sürümü ve cihaz modeli. Cihaz kimliği telefondan çıkmadan önce hash işleminden geçirilir ve tarafımızca profilinizle ilişkilendirilmez. Uygulamaya yazdığınız hiçbir şey gönderilmez.</li>
 </ul>
 <h2>Asla yapmadıklarımız</h2>
-<p>Takip veya reklam kimliği yok. Reklam yok. Verilerinizin satışı veya paylaşımı yok. Kullanıcı hesabı yok ve sizi kişisel olarak tanımlayan hiçbir bilgi tutulmuyor.</p>
+<p>Takip veya reklam kimliği yok. Reklam yok. Verileriniz satılmaz. Hizmet sağlayıcıları yalnızca yukarıda açıklanan bilgileri işler. Kullanıcı hesabı yok.</p>
 <h2>İletişim</h2>
 <p><a href="mailto:umutmurat275@gmail.com">umutmurat275@gmail.com</a></p>
 </div>
